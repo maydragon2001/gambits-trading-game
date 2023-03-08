@@ -1,0 +1,234 @@
+
+trollUI_1.png
+size: 1903,916
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Billboard_1_LightGlow
+  rotate: false
+  xy: 1206, 502
+  size: 612, 216
+  orig: 635, 224
+  offset: 11, 4
+  index: -1
+Billboard_2_LightGlow
+  rotate: false
+  xy: 1223, 738
+  size: 457, 178
+  orig: 457, 178
+  offset: 0, 0
+  index: -1
+Bridge_Back
+  rotate: false
+  xy: 1123, 183
+  size: 562, 317
+  orig: 563, 317
+  offset: 1, 0
+  index: -1
+BurningCity
+  rotate: false
+  xy: 669, 585
+  size: 264, 238
+  orig: 276, 249
+  offset: 6, 5
+  index: -1
+Moon
+  rotate: false
+  xy: 1064, 784
+  size: 157, 132
+  orig: 163, 136
+  offset: 3, 2
+  index: -1
+Nuclearwaste
+  rotate: false
+  xy: 0, 661
+  size: 345, 186
+  orig: 345, 187
+  offset: 0, 0
+  index: -1
+Nuclearwaste_Glow
+  rotate: false
+  xy: 391, 321
+  size: 367, 262
+  orig: 374, 262
+  offset: 3, 0
+  index: -1
+Rocket
+  rotate: true
+  xy: 347, 634
+  size: 197, 320
+  orig: 197, 320
+  offset: 0, 0
+  index: -1
+Sun
+  rotate: false
+  xy: 0, 0
+  size: 421, 319
+  orig: 441, 334
+  offset: 10, 7
+  index: -1
+Tree_1
+  rotate: true
+  xy: 935, 540
+  size: 242, 269
+  orig: 242, 269
+  offset: 0, 0
+  index: -1
+Tree_2
+  rotate: false
+  xy: 1682, 720
+  size: 221, 196
+  orig: 221, 196
+  offset: 0, 0
+  index: -1
+Troll_Divingboard
+  rotate: true
+  xy: 201, 850
+  size: 66, 73
+  orig: 68, 75
+  offset: 1, 1
+  index: -1
+Troll_Mint
+  rotate: true
+  xy: 760, 226
+  size: 312, 361
+  orig: 312, 361
+  offset: 0, 0
+  index: -1
+Troll_Peeing
+  rotate: true
+  xy: 729, 825
+  size: 91, 333
+  orig: 265, 340
+  offset: 168, 7
+  index: -1
+Troll_TireSwing
+  rotate: true
+  xy: 109, 851
+  size: 65, 90
+  orig: 70, 101
+  offset: 4, 9
+  index: -1
+Troll_Umbrella
+  rotate: false
+  xy: 0, 377
+  size: 389, 255
+  orig: 391, 260
+  offset: 2, 0
+  index: -1
+WorkTroll
+  rotate: false
+  xy: 539, 833
+  size: 93, 83
+  orig: 94, 83
+  offset: 1, 0
+  index: -1
+WorkTroll_1
+  rotate: false
+  xy: 634, 833
+  size: 93, 83
+  orig: 98, 87
+  offset: 2, 2
+  index: -1
+WorkTroll_2
+  rotate: false
+  xy: 447, 836
+  size: 90, 80
+  orig: 94, 84
+  offset: 2, 2
+  index: -1
+WorkTroll_3
+  rotate: false
+  xy: 355, 838
+  size: 90, 78
+  orig: 94, 82
+  offset: 2, 2
+  index: -1
+WorkTroll_4
+  rotate: false
+  xy: 276, 849
+  size: 77, 67
+  orig: 81, 70
+  offset: 2, 1
+  index: -1
+WorkTroll_5
+  rotate: false
+  xy: 59, 880
+  size: 48, 36
+  orig: 51, 38
+  offset: 1, 1
+  index: -1
+WorkTroll_6
+  rotate: false
+  xy: 26, 895
+  size: 31, 21
+  orig: 33, 23
+  offset: 1, 1
+  index: -1
+WorkTroll_7
+  rotate: false
+  xy: 0, 900
+  size: 24, 16
+  orig: 24, 17
+  offset: 0, 0
+  index: -1
+
+trollUI_12.png
+size: 1899,1022
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Billboard_1
+  rotate: true
+  xy: 0, 66
+  size: 578, 924
+  orig: 578, 924
+  offset: 0, 0
+  index: -1
+Billboard_2
+  rotate: true
+  xy: 0, 675
+  size: 347, 780
+  orig: 350, 781
+  offset: 0, 0
+  index: -1
+Bridge_Front
+  rotate: false
+  xy: 782, 646
+  size: 1117, 376
+  orig: 1121, 376
+  offset: 3, 0
+  index: -1
+Building
+  rotate: true
+  xy: 926, 0
+  size: 644, 652
+  orig: 644, 652
+  offset: 0, 0
+  index: -1
+
+trollUI_13.png
+size: 751,749
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BurningCity_Glow
+  rotate: true
+  xy: 0, 0
+  size: 749, 751
+  orig: 784, 786
+  offset: 17, 17
+  index: -1
+
+trollUI_14.png
+size: 1920,1080
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BG
+  rotate: false
+  xy: 0, 0
+  size: 1920, 1080
+  orig: 1920, 1080
+  offset: 0, 0
+  index: -1
